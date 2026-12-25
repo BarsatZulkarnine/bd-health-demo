@@ -1,0 +1,1 @@
+{ "issuer": "https://demo.invalid/realms/demo", "clientId": "demo", "baseDomain": "demo.invalid", "api": "/api" }
